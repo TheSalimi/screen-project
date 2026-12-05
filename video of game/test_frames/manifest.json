@@ -1,0 +1,1912 @@
+{
+  "source_video": "../EA_SPORTS_FC™_27_XBOX_One_2026_11_18_17_53_17_herminal_com_compressed.mp4",
+  "width": 1280,
+  "height": 720,
+  "source_pts_time_base": "1/60000",
+  "frames": [
+    {
+      "path": "main_page/fc27_00-05-000.png",
+      "category": "main_page",
+      "timestamp_ms": 5000,
+      "source_pts": 300300,
+      "expected": {
+        "active_tab": "Featured"
+      },
+      "regions": {
+        "selected_control": [
+          194,
+          48,
+          264,
+          70
+        ],
+        "tab_bar": [
+          172,
+          37,
+          814,
+          77
+        ]
+      }
+    },
+    {
+      "path": "main_page/fc27_00-07-000.png",
+      "category": "main_page",
+      "timestamp_ms": 7000,
+      "source_pts": 420420,
+      "expected": {
+        "active_tab": "Play"
+      },
+      "regions": {
+        "selected_control": [
+          289,
+          48,
+          325,
+          70
+        ],
+        "tab_bar": [
+          172,
+          37,
+          814,
+          77
+        ]
+      }
+    },
+    {
+      "path": "main_page/fc27_00-09-000.png",
+      "category": "main_page",
+      "timestamp_ms": 9000,
+      "source_pts": 540540,
+      "expected": {
+        "active_tab": "Objectives"
+      },
+      "regions": {
+        "selected_control": [
+          348,
+          48,
+          432,
+          70
+        ],
+        "tab_bar": [
+          172,
+          37,
+          814,
+          77
+        ]
+      }
+    },
+    {
+      "path": "main_page/fc27_00-18-000.png",
+      "category": "main_page",
+      "timestamp_ms": 18000,
+      "source_pts": 1080079,
+      "expected": {
+        "active_tab": "Club"
+      },
+      "regions": {
+        "selected_control": [
+          454,
+          48,
+          494,
+          70
+        ],
+        "tab_bar": [
+          172,
+          37,
+          814,
+          77
+        ]
+      }
+    },
+    {
+      "path": "main_page/fc27_00-19-500.png",
+      "category": "main_page",
+      "timestamp_ms": 19500,
+      "source_pts": 1170169,
+      "expected": {
+        "active_tab": "SBC"
+      },
+      "regions": {
+        "selected_control": [
+          515,
+          48,
+          553,
+          70
+        ],
+        "tab_bar": [
+          172,
+          37,
+          814,
+          77
+        ]
+      }
+    },
+    {
+      "path": "main_page/fc27_00-20-500.png",
+      "category": "main_page",
+      "timestamp_ms": 20500,
+      "source_pts": 1230229,
+      "expected": {
+        "active_tab": "Transfers"
+      },
+      "regions": {
+        "selected_control": [
+          575,
+          48,
+          650,
+          70
+        ],
+        "tab_bar": [
+          172,
+          37,
+          814,
+          77
+        ]
+      }
+    },
+    {
+      "path": "transfer_market_landing/fc27_00-23-000.png",
+      "category": "transfer_market_landing",
+      "timestamp_ms": 23000,
+      "source_pts": 1380379,
+      "expected": {
+        "active_tab": "Transfer Market"
+      },
+      "regions": {
+        "selected_control": [
+          301,
+          48,
+          427,
+          70
+        ],
+        "tab_bar": [
+          285,
+          37,
+          702,
+          77
+        ]
+      }
+    },
+    {
+      "path": "player_search_filters/fc27_00-33-000.png",
+      "category": "player_search_filters",
+      "timestamp_ms": 33000,
+      "source_pts": 1980979,
+      "expected": {
+        "selected_filter": "Name",
+        "selected_subfilter": null,
+        "player_name": "ANY",
+        "prices": {
+          "min_price": "ANY",
+          "max_price": "ANY",
+          "min_buy_now": "ANY",
+          "max_buy_now": "ANY"
+        }
+      },
+      "regions": {
+        "selected_control": [
+          67,
+          178,
+          358,
+          402
+        ],
+        "player_name": [
+          114,
+          356,
+          309,
+          388
+        ],
+        "prices": [
+          80,
+          442,
+          343,
+          604
+        ]
+      }
+    },
+    {
+      "path": "search-window/fc27_01-11-000.png",
+      "category": "search-window",
+      "timestamp_ms": 71000,
+      "source_pts": 4260256,
+      "expected": {
+        "query": "",
+        "selected_character": "A",
+        "selected_player_index": null,
+        "selected_player_name": null,
+        "visible_results": []
+      },
+      "regions": {
+        "selected_control": [
+          363,
+          135,
+          407,
+          179
+        ],
+        "query": [
+          376,
+          244,
+          932,
+          302
+        ],
+        "visible_results": [
+          364,
+          316,
+          938,
+          545
+        ]
+      }
+    },
+    {
+      "path": "search-window/fc27_01-12-000.png",
+      "category": "search-window",
+      "timestamp_ms": 72000,
+      "source_pts": 4320316,
+      "expected": {
+        "query": "AN",
+        "selected_character": "N",
+        "selected_player_index": null,
+        "selected_player_name": null,
+        "visible_results": [
+          {
+            "player_name": "Nadine Angerer",
+            "overall": 92
+          },
+          {
+            "player_name": "Andrés Iniesta",
+            "overall": 92
+          },
+          {
+            "player_name": "Zico",
+            "overall": 91
+          },
+          {
+            "player_name": "Andrea Pirlo",
+            "overall": 90
+          },
+          {
+            "player_name": "Andriy Shevchenko",
+            "overall": 89
+          }
+        ]
+      },
+      "regions": {
+        "selected_control": [
+          363,
+          177,
+          407,
+          221
+        ],
+        "query": [
+          376,
+          244,
+          932,
+          302
+        ],
+        "visible_results": [
+          364,
+          316,
+          938,
+          545
+        ]
+      }
+    },
+    {
+      "path": "search-window/fc27_01-15-000.png",
+      "category": "search-window",
+      "timestamp_ms": 75000,
+      "source_pts": 4500496,
+      "expected": {
+        "query": "ANG",
+        "selected_character": "F",
+        "selected_player_index": null,
+        "selected_player_name": null,
+        "visible_results": [
+          {
+            "player_name": "Nadine Angerer",
+            "overall": 92
+          },
+          {
+            "player_name": "Míchel Salgado",
+            "overall": 87
+          },
+          {
+            "player_name": "Angelo Stiller",
+            "overall": 83
+          },
+          {
+            "player_name": "André-Franck Zambo Anguissa",
+            "overall": 82
+          },
+          {
+            "player_name": "Ángel Di María",
+            "overall": 82
+          }
+        ]
+      },
+      "regions": {
+        "selected_control": [
+          588,
+          135,
+          632,
+          179
+        ],
+        "query": [
+          376,
+          244,
+          932,
+          302
+        ],
+        "visible_results": [
+          364,
+          316,
+          938,
+          545
+        ]
+      }
+    },
+    {
+      "path": "search-window/fc27_01-16-000.png",
+      "category": "search-window",
+      "timestamp_ms": 76000,
+      "source_pts": 4560556,
+      "expected": {
+        "query": "ANGE",
+        "selected_character": "F",
+        "selected_player_index": null,
+        "selected_player_name": null,
+        "visible_results": [
+          {
+            "player_name": "Nadine Angerer",
+            "overall": 92
+          },
+          {
+            "player_name": "Míchel Salgado",
+            "overall": 87
+          },
+          {
+            "player_name": "Angelo Stiller",
+            "overall": 83
+          },
+          {
+            "player_name": "Ángel Di María",
+            "overall": 82
+          },
+          {
+            "player_name": "Filippa Angeldahl",
+            "overall": 81
+          }
+        ]
+      },
+      "regions": {
+        "selected_control": [
+          588,
+          135,
+          632,
+          179
+        ],
+        "query": [
+          376,
+          244,
+          932,
+          302
+        ],
+        "visible_results": [
+          364,
+          316,
+          938,
+          545
+        ]
+      }
+    },
+    {
+      "path": "search-window/fc27_01-18-000.png",
+      "category": "search-window",
+      "timestamp_ms": 78000,
+      "source_pts": 4680676,
+      "expected": {
+        "query": "ANGEL",
+        "selected_character": "L",
+        "selected_player_index": null,
+        "selected_player_name": null,
+        "visible_results": [
+          {
+            "player_name": "Míchel Salgado",
+            "overall": 87
+          },
+          {
+            "player_name": "Angelo Stiller",
+            "overall": 83
+          },
+          {
+            "player_name": "Ángel Di María",
+            "overall": 82
+          },
+          {
+            "player_name": "Filippa Angeldahl",
+            "overall": 81
+          },
+          {
+            "player_name": "Ángela Sosa",
+            "overall": 80
+          }
+        ]
+      },
+      "regions": {
+        "selected_control": [
+          858,
+          135,
+          902,
+          179
+        ],
+        "query": [
+          376,
+          244,
+          932,
+          302
+        ],
+        "visible_results": [
+          364,
+          316,
+          938,
+          545
+        ]
+      }
+    },
+    {
+      "path": "search-window/fc27_01-19-000.png",
+      "category": "search-window",
+      "timestamp_ms": 79000,
+      "source_pts": 4740736,
+      "expected": {
+        "query": "ANGEL",
+        "selected_character": null,
+        "selected_player_index": 2,
+        "selected_player_name": "Angelo Stiller",
+        "visible_results": [
+          {
+            "player_name": "Míchel Salgado",
+            "overall": 87
+          },
+          {
+            "player_name": "Angelo Stiller",
+            "overall": 83
+          },
+          {
+            "player_name": "Ángel Di María",
+            "overall": 82
+          },
+          {
+            "player_name": "Filippa Angeldahl",
+            "overall": 81
+          },
+          {
+            "player_name": "Ángela Sosa",
+            "overall": 80
+          }
+        ]
+      },
+      "regions": {
+        "selected_control": [
+          362,
+          397,
+          931,
+          434
+        ],
+        "query": [
+          376,
+          244,
+          932,
+          302
+        ],
+        "visible_results": [
+          364,
+          316,
+          938,
+          545
+        ]
+      }
+    },
+    {
+      "path": "player_search_filters/fc27_01-20-000.png",
+      "category": "player_search_filters",
+      "timestamp_ms": 80000,
+      "source_pts": 4800796,
+      "expected": {
+        "selected_filter": "Name",
+        "selected_subfilter": null,
+        "player_name": "Angelo Stiller",
+        "prices": {
+          "min_price": "ANY",
+          "max_price": "ANY",
+          "min_buy_now": "ANY",
+          "max_buy_now": "ANY"
+        }
+      },
+      "regions": {
+        "selected_control": [
+          67,
+          178,
+          358,
+          402
+        ],
+        "player_name": [
+          114,
+          356,
+          309,
+          388
+        ],
+        "prices": [
+          80,
+          442,
+          343,
+          604
+        ]
+      }
+    },
+    {
+      "path": "player_search_filters/fc27_01-21-000.png",
+      "category": "player_search_filters",
+      "timestamp_ms": 81000,
+      "source_pts": 4860856,
+      "expected": {
+        "selected_filter": "Pricing",
+        "selected_subfilter": null,
+        "player_name": "Angelo Stiller",
+        "prices": {
+          "min_price": "ANY",
+          "max_price": "ANY",
+          "min_buy_now": "ANY",
+          "max_buy_now": "ANY"
+        }
+      },
+      "regions": {
+        "selected_control": [
+          67,
+          394,
+          358,
+          615
+        ],
+        "player_name": [
+          114,
+          356,
+          309,
+          388
+        ],
+        "prices": [
+          80,
+          442,
+          343,
+          604
+        ]
+      }
+    },
+    {
+      "path": "player_search_filters/fc27_01-22-000.png",
+      "category": "player_search_filters",
+      "timestamp_ms": 82000,
+      "source_pts": 4920916,
+      "expected": {
+        "selected_filter": "Pricing",
+        "selected_subfilter": "Max. Price",
+        "player_name": "Angelo Stiller",
+        "prices": {
+          "min_price": "ANY",
+          "max_price": "ANY",
+          "min_buy_now": "ANY",
+          "max_buy_now": "ANY"
+        }
+      },
+      "regions": {
+        "selected_control": [
+          67,
+          394,
+          358,
+          615
+        ],
+        "player_name": [
+          114,
+          356,
+          309,
+          388
+        ],
+        "prices": [
+          80,
+          442,
+          343,
+          604
+        ],
+        "selected_subfilter": [
+          83,
+          486,
+          343,
+          516
+        ]
+      }
+    },
+    {
+      "path": "player_search_filters/fc27_01-23-000.png",
+      "category": "player_search_filters",
+      "timestamp_ms": 83000,
+      "source_pts": 4980976,
+      "expected": {
+        "selected_filter": "Pricing",
+        "selected_subfilter": "Min. Buy Now",
+        "player_name": "Angelo Stiller",
+        "prices": {
+          "min_price": "ANY",
+          "max_price": "ANY",
+          "min_buy_now": 600,
+          "max_buy_now": "ANY"
+        }
+      },
+      "regions": {
+        "selected_control": [
+          67,
+          394,
+          358,
+          615
+        ],
+        "player_name": [
+          114,
+          356,
+          309,
+          388
+        ],
+        "prices": [
+          80,
+          442,
+          343,
+          604
+        ],
+        "selected_subfilter": [
+          83,
+          527,
+          343,
+          556
+        ]
+      }
+    },
+    {
+      "path": "player_search_filters/fc27_01-26-000.png",
+      "category": "player_search_filters",
+      "timestamp_ms": 86000,
+      "source_pts": 5160155,
+      "expected": {
+        "selected_filter": "Pricing",
+        "selected_subfilter": "Min. Price",
+        "player_name": "Angelo Stiller",
+        "prices": {
+          "min_price": 1200,
+          "max_price": "ANY",
+          "min_buy_now": "ANY",
+          "max_buy_now": "ANY"
+        }
+      },
+      "regions": {
+        "selected_control": [
+          67,
+          394,
+          358,
+          615
+        ],
+        "player_name": [
+          114,
+          356,
+          309,
+          388
+        ],
+        "prices": [
+          80,
+          442,
+          343,
+          604
+        ],
+        "selected_subfilter": [
+          83,
+          446,
+          343,
+          475
+        ]
+      }
+    },
+    {
+      "path": "player_search_filters/fc27_01-52-000.png",
+      "category": "player_search_filters",
+      "timestamp_ms": 112000,
+      "source_pts": 6720714,
+      "expected": {
+        "selected_filter": "Pricing",
+        "selected_subfilter": "Min. Buy Now",
+        "player_name": "Angelo Stiller",
+        "prices": {
+          "min_price": 2700,
+          "max_price": 2800,
+          "min_buy_now": "ANY",
+          "max_buy_now": "ANY"
+        }
+      },
+      "regions": {
+        "selected_control": [
+          67,
+          394,
+          358,
+          615
+        ],
+        "player_name": [
+          114,
+          356,
+          309,
+          388
+        ],
+        "prices": [
+          80,
+          442,
+          343,
+          604
+        ],
+        "selected_subfilter": [
+          83,
+          527,
+          343,
+          556
+        ]
+      }
+    },
+    {
+      "path": "player_search_filters/fc27_01-56-000.png",
+      "category": "player_search_filters",
+      "timestamp_ms": 116000,
+      "source_pts": 6960954,
+      "expected": {
+        "selected_filter": "Pricing",
+        "selected_subfilter": "Max. Buy Now",
+        "player_name": "Angelo Stiller",
+        "prices": {
+          "min_price": 2700,
+          "max_price": 2800,
+          "min_buy_now": 3300,
+          "max_buy_now": 3400
+        }
+      },
+      "regions": {
+        "selected_control": [
+          67,
+          394,
+          358,
+          615
+        ],
+        "player_name": [
+          114,
+          356,
+          309,
+          388
+        ],
+        "prices": [
+          80,
+          442,
+          343,
+          604
+        ],
+        "selected_subfilter": [
+          83,
+          567,
+          343,
+          598
+        ]
+      }
+    },
+    {
+      "path": "player_search_filters/fc27_01-59-000.png",
+      "category": "player_search_filters",
+      "timestamp_ms": 119000,
+      "source_pts": 7140133,
+      "expected": {
+        "selected_filter": "Pricing",
+        "selected_subfilter": null,
+        "player_name": "Angelo Stiller",
+        "prices": {
+          "min_price": 2700,
+          "max_price": 2800,
+          "min_buy_now": 3300,
+          "max_buy_now": 3400
+        }
+      },
+      "regions": {
+        "selected_control": [
+          67,
+          394,
+          358,
+          615
+        ],
+        "player_name": [
+          114,
+          356,
+          309,
+          388
+        ],
+        "prices": [
+          80,
+          442,
+          343,
+          604
+        ]
+      }
+    },
+    {
+      "path": "search_result_carousel/fc27_02-02-000.png",
+      "category": "search_result_carousel",
+      "timestamp_ms": 122000,
+      "source_pts": 7320313,
+      "expected": {
+        "page_number": 1,
+        "selected_player_index": 1,
+        "visible_card_count": 10,
+        "selected_player": {
+          "card_name": "Stiller",
+          "overall": 83,
+          "position": "CDM",
+          "pac": 59,
+          "sho": 59,
+          "pas": 84,
+          "dri": 84,
+          "phy": 72,
+          "def": 76
+        },
+        "listing": {
+          "start_price": 2800,
+          "current_bid": null,
+          "buy_now_price": 3400,
+          "time_remaining": "8 Mins 39 Secs",
+          "green_checkmark": false
+        }
+      },
+      "regions": {
+        "selected_control": [
+          90,
+          249,
+          232,
+          445
+        ],
+        "page_number": [
+          621,
+          199,
+          710,
+          240
+        ],
+        "listing": [
+          449,
+          463,
+          830,
+          597
+        ]
+      }
+    },
+    {
+      "path": "search_result_carousel/fc27_02-07-000.png",
+      "category": "search_result_carousel",
+      "timestamp_ms": 127000,
+      "source_pts": 7620613,
+      "expected": {
+        "page_number": 2,
+        "selected_player_index": 1,
+        "visible_card_count": 5,
+        "selected_player": {
+          "card_name": "Stiller",
+          "overall": 83,
+          "position": "CDM",
+          "pac": 59,
+          "sho": 59,
+          "pas": 84,
+          "dri": 84,
+          "phy": 72,
+          "def": 76
+        },
+        "listing": {
+          "start_price": 2800,
+          "current_bid": null,
+          "buy_now_price": 3400,
+          "time_remaining": "10 Mins 31 Secs",
+          "green_checkmark": false
+        }
+      },
+      "regions": {
+        "selected_control": [
+          360,
+          248,
+          506,
+          449
+        ],
+        "page_number": [
+          621,
+          199,
+          710,
+          240
+        ],
+        "listing": [
+          449,
+          463,
+          830,
+          597
+        ]
+      }
+    },
+    {
+      "path": "bid_dialog/fc27_02-11-500.png",
+      "category": "bid_dialog",
+      "timestamp_ms": 131500,
+      "source_pts": 7890883,
+      "expected": {
+        "selected_option": "Bid",
+        "options": [
+          "Bid",
+          "Buy Now",
+          "Add to Transfer Targets",
+          "Compare Price"
+        ],
+        "bid": 2800,
+        "buy_now_price": 3400
+      },
+      "regions": {
+        "selected_control": [
+          443,
+          248,
+          1184,
+          297
+        ],
+        "options": [
+          443,
+          247,
+          1184,
+          444
+        ]
+      }
+    },
+    {
+      "path": "bid_dialog/fc27_02-12-000.png",
+      "category": "bid_dialog",
+      "timestamp_ms": 132000,
+      "source_pts": 7920913,
+      "expected": {
+        "selected_option": "Buy Now",
+        "options": [
+          "Bid",
+          "Buy Now",
+          "Add to Transfer Targets",
+          "Compare Price"
+        ],
+        "bid": 2800,
+        "buy_now_price": 3400
+      },
+      "regions": {
+        "selected_control": [
+          443,
+          295,
+          1184,
+          344
+        ],
+        "options": [
+          443,
+          247,
+          1184,
+          444
+        ]
+      }
+    },
+    {
+      "path": "yes or no/fc27_02-12-500.png",
+      "category": "yes or no",
+      "timestamp_ms": 132500,
+      "source_pts": 7950943,
+      "expected": {
+        "message": "Do you want to get this item for 3,400 FUT Coins?",
+        "options": [
+          "Yes",
+          "No"
+        ],
+        "selected_option": "No"
+      },
+      "regions": {
+        "selected_control": [
+          602,
+          433,
+          679,
+          481
+        ],
+        "message": [
+          336,
+          240,
+          943,
+          333
+        ],
+        "options": [
+          594,
+          375,
+          686,
+          484
+        ]
+      }
+    },
+    {
+      "path": "yes or no/fc27_02-13-000.png",
+      "category": "yes or no",
+      "timestamp_ms": 133000,
+      "source_pts": 7980973,
+      "expected": {
+        "message": "Do you want to get this item for 3,400 FUT Coins?",
+        "options": [
+          "Yes",
+          "No"
+        ],
+        "selected_option": "Yes"
+      },
+      "regions": {
+        "selected_control": [
+          596,
+          379,
+          685,
+          424
+        ],
+        "message": [
+          336,
+          240,
+          943,
+          333
+        ],
+        "options": [
+          594,
+          375,
+          686,
+          484
+        ]
+      }
+    },
+    {
+      "path": "yes or no/fc27_02-15-000.png",
+      "category": "yes or no",
+      "timestamp_ms": 135000,
+      "source_pts": 8100092,
+      "expected": {
+        "message": "Your transfer market acquisition was successful. Would you like to continue searching or assign your new item now?",
+        "options": [
+          "Assign Now",
+          "Continue searching"
+        ],
+        "selected_option": "Continue searching"
+      },
+      "regions": {
+        "selected_control": [
+          540,
+          451,
+          734,
+          502
+        ],
+        "message": [
+          300,
+          225,
+          982,
+          365
+        ],
+        "options": [
+          536,
+          397,
+          738,
+          505
+        ]
+      }
+    },
+    {
+      "path": "search_result_carousel/fc27_02-16-200.png",
+      "category": "search_result_carousel",
+      "timestamp_ms": 136200,
+      "source_pts": 8172164,
+      "expected": {
+        "page_number": 1,
+        "selected_player_index": 2,
+        "visible_card_count": 10,
+        "selected_player": {
+          "card_name": "Stiller",
+          "overall": 83,
+          "position": "CDM",
+          "pac": 59,
+          "sho": 59,
+          "pas": 84,
+          "dri": 84,
+          "phy": 72,
+          "def": 76
+        },
+        "listing": {
+          "start_price": 2800,
+          "current_bid": null,
+          "buy_now_price": 3400,
+          "time_remaining": "8 Mins 31 Secs",
+          "green_checkmark": false
+        }
+      },
+      "regions": {
+        "selected_control": [
+          199,
+          249,
+          341,
+          445
+        ],
+        "page_number": [
+          621,
+          199,
+          710,
+          240
+        ],
+        "listing": [
+          449,
+          463,
+          830,
+          597
+        ]
+      }
+    },
+    {
+      "path": "search_result_carousel/fc27_02-20-000.png",
+      "category": "search_result_carousel",
+      "timestamp_ms": 140000,
+      "source_pts": 8400392,
+      "expected": {
+        "page_number": 1,
+        "selected_player_index": 3,
+        "visible_card_count": 10,
+        "selected_player": {
+          "card_name": "Stiller",
+          "overall": 83,
+          "position": "CDM",
+          "pac": 59,
+          "sho": 59,
+          "pas": 84,
+          "dri": 84,
+          "phy": 72,
+          "def": 76
+        },
+        "listing": {
+          "start_price": 2800,
+          "current_bid": null,
+          "buy_now_price": 3400,
+          "time_remaining": "8 Mins 37 Secs",
+          "green_checkmark": false
+        }
+      },
+      "regions": {
+        "selected_control": [
+          307,
+          250,
+          450,
+          445
+        ],
+        "page_number": [
+          621,
+          199,
+          710,
+          240
+        ],
+        "listing": [
+          449,
+          463,
+          830,
+          597
+        ]
+      }
+    },
+    {
+      "path": "search_result_carousel/fc27_02-36-150.png",
+      "category": "search_result_carousel",
+      "timestamp_ms": 156150,
+      "source_pts": 9369360,
+      "expected": {
+        "page_number": 1,
+        "selected_player_index": 9,
+        "visible_card_count": 10,
+        "selected_player": {
+          "card_name": "Stiller",
+          "overall": 83,
+          "position": "CDM",
+          "pac": 59,
+          "sho": 59,
+          "pas": 84,
+          "dri": 84,
+          "phy": 72,
+          "def": 76
+        },
+        "listing": {
+          "start_price": 2800,
+          "current_bid": 3400,
+          "buy_now_price": 3400,
+          "time_remaining": "Expired",
+          "green_checkmark": true
+        }
+      },
+      "regions": {
+        "selected_control": [
+          958,
+          250,
+          1103,
+          446
+        ],
+        "page_number": [
+          621,
+          199,
+          710,
+          240
+        ],
+        "listing": [
+          449,
+          463,
+          830,
+          597
+        ]
+      }
+    },
+    {
+      "path": "search_result_carousel/fc27_02-48-000.png",
+      "category": "search_result_carousel",
+      "timestamp_ms": 168000,
+      "source_pts": 10080070,
+      "expected": {
+        "page_number": 2,
+        "selected_player_index": 4,
+        "visible_card_count": 5,
+        "selected_player": {
+          "card_name": "Stiller",
+          "overall": 83,
+          "position": "CDM",
+          "pac": 59,
+          "sho": 59,
+          "pas": 84,
+          "dri": 84,
+          "phy": 72,
+          "def": 76
+        },
+        "listing": {
+          "start_price": 2800,
+          "current_bid": 3400,
+          "buy_now_price": 3400,
+          "time_remaining": "Expired",
+          "green_checkmark": true
+        }
+      },
+      "regions": {
+        "selected_control": [
+          690,
+          249,
+          831,
+          447
+        ],
+        "page_number": [
+          621,
+          199,
+          710,
+          240
+        ],
+        "listing": [
+          449,
+          463,
+          830,
+          597
+        ]
+      }
+    },
+    {
+      "path": "live search result/fc27_03-03-000.png",
+      "category": "live search result",
+      "timestamp_ms": 183000,
+      "source_pts": 10980970,
+      "expected": {
+        "highlighted_section": "Keep Items",
+        "keep_item_count": 14,
+        "quick_sell_item_count": 0,
+        "quick_sell_coins": 0
+      },
+      "regions": {
+        "highlighted_section": [
+          71,
+          187,
+          1209,
+          517
+        ]
+      }
+    },
+    {
+      "path": "live search result/fc27_03-08-500.png",
+      "category": "live search result",
+      "timestamp_ms": 188500,
+      "source_pts": 11310299,
+      "expected": {
+        "highlighted_section": "Quick Sell Now",
+        "keep_item_count": 0,
+        "quick_sell_item_count": 14,
+        "quick_sell_coins": 8246
+      },
+      "regions": {
+        "highlighted_section": [
+          71,
+          279,
+          1209,
+          608
+        ]
+      }
+    },
+    {
+      "path": "live search result/fc27_03-09-000.png",
+      "category": "live search result",
+      "timestamp_ms": 189000,
+      "source_pts": 11340329,
+      "expected": {
+        "highlighted_section": "Quick Sell Now",
+        "keep_item_count": 0,
+        "quick_sell_item_count": 14,
+        "quick_sell_coins": 8246,
+        "message": "Quick Sell these Items for 8,246 FUT Coins?",
+        "options": [
+          "Quick Sell Items",
+          "Cancel"
+        ]
+      },
+      "regions": {
+        "highlighted_section": [
+          71,
+          279,
+          1209,
+          608
+        ],
+        "message": [
+          71,
+          225,
+          1209,
+          280
+        ],
+        "options": [
+          30,
+          681,
+          263,
+          707
+        ]
+      }
+    },
+    {
+      "path": "player_search_filters/fc27_03-18-000.png",
+      "category": "player_search_filters",
+      "timestamp_ms": 198000,
+      "source_pts": 11880869,
+      "expected": {
+        "selected_filter": "Rarity",
+        "selected_subfilter": "upper row",
+        "player_name": "Angelo Stiller",
+        "prices": {
+          "min_price": 2700,
+          "max_price": 2800,
+          "min_buy_now": 3300,
+          "max_buy_now": 3400
+        }
+      },
+      "regions": {
+        "selected_control": [
+          351,
+          180,
+          645,
+          399
+        ],
+        "player_name": [
+          114,
+          356,
+          309,
+          388
+        ],
+        "prices": [
+          80,
+          442,
+          343,
+          604
+        ],
+        "selected_subfilter": [
+          367,
+          321,
+          628,
+          354
+        ]
+      }
+    },
+    {
+      "path": "player_search_filters/fc27_03-19-000.png",
+      "category": "player_search_filters",
+      "timestamp_ms": 199000,
+      "source_pts": 11940929,
+      "expected": {
+        "selected_filter": "Rarity",
+        "selected_subfilter": "lower row",
+        "player_name": "Angelo Stiller",
+        "prices": {
+          "min_price": 2700,
+          "max_price": 2800,
+          "min_buy_now": 3300,
+          "max_buy_now": 3400
+        }
+      },
+      "regions": {
+        "selected_control": [
+          351,
+          180,
+          645,
+          399
+        ],
+        "player_name": [
+          114,
+          356,
+          309,
+          388
+        ],
+        "prices": [
+          80,
+          442,
+          343,
+          604
+        ],
+        "selected_subfilter": [
+          367,
+          353,
+          628,
+          388
+        ]
+      }
+    },
+    {
+      "path": "player_search_filters/fc27_03-23-000.png",
+      "category": "player_search_filters",
+      "timestamp_ms": 203000,
+      "source_pts": 12180168,
+      "expected": {
+        "selected_filter": "Position",
+        "selected_subfilter": null,
+        "player_name": "Angelo Stiller",
+        "prices": {
+          "min_price": 2700,
+          "max_price": 2800,
+          "min_buy_now": 3300,
+          "max_buy_now": 3400
+        }
+      },
+      "regions": {
+        "selected_control": [
+          637,
+          180,
+          932,
+          399
+        ],
+        "player_name": [
+          114,
+          356,
+          309,
+          388
+        ],
+        "prices": [
+          80,
+          442,
+          343,
+          604
+        ]
+      }
+    },
+    {
+      "path": "player_search_filters/fc27_03-24-000.png",
+      "category": "player_search_filters",
+      "timestamp_ms": 204000,
+      "source_pts": 12240228,
+      "expected": {
+        "selected_filter": "PlayStyles",
+        "selected_subfilter": null,
+        "player_name": "Angelo Stiller",
+        "prices": {
+          "min_price": 2700,
+          "max_price": 2800,
+          "min_buy_now": 3300,
+          "max_buy_now": 3400
+        }
+      },
+      "regions": {
+        "selected_control": [
+          928,
+          178,
+          1212,
+          294
+        ],
+        "player_name": [
+          114,
+          356,
+          309,
+          388
+        ],
+        "prices": [
+          80,
+          442,
+          343,
+          604
+        ]
+      }
+    },
+    {
+      "path": "player_search_filters/fc27_03-26-000.png",
+      "category": "player_search_filters",
+      "timestamp_ms": 206000,
+      "source_pts": 12360348,
+      "expected": {
+        "selected_filter": "League",
+        "selected_subfilter": null,
+        "player_name": "Angelo Stiller",
+        "prices": {
+          "min_price": 2700,
+          "max_price": 2800,
+          "min_buy_now": 3300,
+          "max_buy_now": 3400
+        }
+      },
+      "regions": {
+        "selected_control": [
+          639,
+          395,
+          934,
+          616
+        ],
+        "player_name": [
+          114,
+          356,
+          309,
+          388
+        ],
+        "prices": [
+          80,
+          442,
+          343,
+          604
+        ]
+      }
+    },
+    {
+      "path": "search-window/fc27_03-32-000.png",
+      "category": "search-window",
+      "timestamp_ms": 212000,
+      "source_pts": 12720708,
+      "expected": {
+        "query": "",
+        "selected_character": "E",
+        "selected_player_index": null,
+        "selected_player_name": null,
+        "visible_results": []
+      },
+      "regions": {
+        "selected_control": [
+          543,
+          135,
+          587,
+          179
+        ],
+        "query": [
+          376,
+          244,
+          932,
+          302
+        ],
+        "visible_results": [
+          364,
+          316,
+          938,
+          545
+        ]
+      }
+    },
+    {
+      "path": "search-window/fc27_03-47-000.png",
+      "category": "search-window",
+      "timestamp_ms": 227000,
+      "source_pts": 13620607,
+      "expected": {
+        "query": "AN",
+        "selected_character": null,
+        "selected_player_index": 2,
+        "selected_player_name": "Andrés Iniesta",
+        "visible_results": [
+          {
+            "player_name": "Nadine Angerer",
+            "overall": 92
+          },
+          {
+            "player_name": "Andrés Iniesta",
+            "overall": 92
+          },
+          {
+            "player_name": "Zico",
+            "overall": 91
+          },
+          {
+            "player_name": "Andrea Pirlo",
+            "overall": 90
+          },
+          {
+            "player_name": "Andriy Shevchenko",
+            "overall": 89
+          }
+        ]
+      },
+      "regions": {
+        "selected_control": [
+          362,
+          397,
+          931,
+          434
+        ],
+        "query": [
+          376,
+          244,
+          932,
+          302
+        ],
+        "visible_results": [
+          364,
+          316,
+          938,
+          545
+        ]
+      }
+    },
+    {
+      "path": "search-window/fc27_03-48-000.png",
+      "category": "search-window",
+      "timestamp_ms": 228000,
+      "source_pts": 13680667,
+      "expected": {
+        "query": "AN",
+        "selected_character": null,
+        "selected_player_index": 4,
+        "selected_player_name": "Andrea Pirlo",
+        "visible_results": [
+          {
+            "player_name": "Nadine Angerer",
+            "overall": 92
+          },
+          {
+            "player_name": "Andrés Iniesta",
+            "overall": 92
+          },
+          {
+            "player_name": "Zico",
+            "overall": 91
+          },
+          {
+            "player_name": "Andrea Pirlo",
+            "overall": 90
+          },
+          {
+            "player_name": "Andriy Shevchenko",
+            "overall": 89
+          }
+        ]
+      },
+      "regions": {
+        "selected_control": [
+          362,
+          467,
+          931,
+          504
+        ],
+        "query": [
+          376,
+          244,
+          932,
+          302
+        ],
+        "visible_results": [
+          364,
+          316,
+          938,
+          545
+        ]
+      }
+    },
+    {
+      "path": "search-window/fc27_03-52-000.png",
+      "category": "search-window",
+      "timestamp_ms": 232000,
+      "source_pts": 13920907,
+      "expected": {
+        "query": "AN",
+        "selected_character": null,
+        "selected_player_index": 5,
+        "selected_player_name": "Antoine Griezmann",
+        "visible_results": [
+          {
+            "player_name": "Antonio Valencia",
+            "overall": 85
+          },
+          {
+            "player_name": "Nicole Anyomi",
+            "overall": 84
+          },
+          {
+            "player_name": "Elliot Anderson",
+            "overall": 84
+          },
+          {
+            "player_name": "Waldemar Anton",
+            "overall": 84
+          },
+          {
+            "player_name": "Antoine Griezmann",
+            "overall": 84
+          }
+        ]
+      },
+      "regions": {
+        "selected_control": [
+          362,
+          502,
+          931,
+          539
+        ],
+        "query": [
+          376,
+          244,
+          932,
+          302
+        ],
+        "visible_results": [
+          364,
+          316,
+          938,
+          545
+        ]
+      }
+    },
+    {
+      "path": "player_search_filters/fc27_04-04-000.png",
+      "category": "player_search_filters",
+      "timestamp_ms": 244000,
+      "source_pts": 14640626,
+      "expected": {
+        "selected_filter": "Pricing",
+        "selected_subfilter": "Min. Buy Now",
+        "player_name": "Angelo Stiller",
+        "prices": {
+          "min_price": 2700,
+          "max_price": 2800,
+          "min_buy_now": 3700,
+          "max_buy_now": 3800
+        }
+      },
+      "regions": {
+        "selected_control": [
+          67,
+          394,
+          358,
+          615
+        ],
+        "player_name": [
+          114,
+          356,
+          309,
+          388
+        ],
+        "prices": [
+          80,
+          442,
+          343,
+          604
+        ],
+        "selected_subfilter": [
+          83,
+          527,
+          343,
+          556
+        ]
+      }
+    },
+    {
+      "path": "player_search_filters/fc27_04-12-000.png",
+      "category": "player_search_filters",
+      "timestamp_ms": 252000,
+      "source_pts": 15120105,
+      "expected": {
+        "selected_filter": "Pricing",
+        "selected_subfilter": null,
+        "player_name": "Angelo Stiller",
+        "prices": {
+          "min_price": 3500,
+          "max_price": 3600,
+          "min_buy_now": 3800,
+          "max_buy_now": 3900
+        }
+      },
+      "regions": {
+        "selected_control": [
+          67,
+          394,
+          358,
+          615
+        ],
+        "player_name": [
+          114,
+          356,
+          309,
+          388
+        ],
+        "prices": [
+          80,
+          442,
+          343,
+          604
+        ]
+      }
+    },
+    {
+      "path": "transfer_market_landing/fc27_04-24-000.png",
+      "category": "transfer_market_landing",
+      "timestamp_ms": 264000,
+      "source_pts": 15840825,
+      "expected": {
+        "active_tab": "Transfer Market"
+      },
+      "regions": {
+        "selected_control": [
+          301,
+          48,
+          427,
+          70
+        ],
+        "tab_bar": [
+          285,
+          37,
+          702,
+          77
+        ]
+      }
+    },
+    {
+      "path": "main_page/fc27_04-27-000.png",
+      "category": "main_page",
+      "timestamp_ms": 267000,
+      "source_pts": 16020004,
+      "expected": {
+        "active_tab": "Transfers"
+      },
+      "regions": {
+        "selected_control": [
+          575,
+          48,
+          650,
+          70
+        ],
+        "tab_bar": [
+          172,
+          37,
+          814,
+          77
+        ]
+      }
+    },
+    {
+      "path": "transfer_market_landing/fc27_04-38-000.png",
+      "category": "transfer_market_landing",
+      "timestamp_ms": 278000,
+      "source_pts": 16680664,
+      "expected": {
+        "active_tab": "Transfer Market"
+      },
+      "regions": {
+        "selected_control": [
+          301,
+          48,
+          427,
+          70
+        ],
+        "tab_bar": [
+          285,
+          37,
+          702,
+          77
+        ]
+      }
+    }
+  ],
+  "region_format": "pixel_xyxy_half_open"
+}
